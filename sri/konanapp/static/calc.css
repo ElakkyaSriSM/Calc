@@ -1,0 +1,42 @@
+#result {
+    width: 250px;
+    height: 40px;
+    text-align: right;
+    font-size: 20px;
+}
+
+.cal {
+    margin-left: 40%;
+    margin-top: 150px;
+    background-color: #26765b;
+    height: 300px;
+    width: 250px;
+    padding: 10px;
+}
+
+.num {
+    background-color: rgba(26, 37, 37, 0.466);
+    padding: 20px;
+}
+
+.b1,.b2,.b3,.b4 {
+    display: flex;
+    gap: 37px;
+}
+
+button {
+    background-color: rgb(240, 179, 139);
+    border-style: solid;
+    border-radius: 10px;
+    border-color: rgba(153, 255, 189, 0.179);
+}
+
+h2 {
+    color: beige;
+    margin-top:40px;
+    margin-right:38px;
+}
+
+body {
+    background-color: black;
+}
